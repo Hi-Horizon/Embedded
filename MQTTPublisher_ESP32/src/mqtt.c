@@ -125,9 +125,9 @@ void mqtt_app_start(esp_mqtt_client_handle_t *client) {
             .verification.certificate = (const char *)mqtt_eclipseprojects_io_pem_start,
         },
         .credentials = {
-            .username = "admin",
+            .username = "",
             .authentication = {
-                .password = "H1hrtFTW",
+                .password = "8mUypFUNedZlQXoyHSANVUDWffc7rlcxMIPMt8FqI4QM2XL5wmdDCAqXQX7nYlGA",
             }
         }
     };

@@ -5,6 +5,8 @@
   </component>
   <component name="BackendCodeEditorMiscSettings">
     <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
   </component>
   <component name="CMakePresetLoader">{
   &quot;useNewFormat&quot;: true
@@ -32,7 +34,14 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="058b4444-4f75-4b49-b8e5-d404601e9cf7" name="Changes" comment="" />
+    <list default="true" id="058b4444-4f75-4b49-b8e5-d404601e9cf7" name="Changes" comment="Commons: remove esp_idf specific line in CMakeLists.txt, link buffer.h in CANparser.h correctly">
+      <change beforePath="$PROJECT_DIR$/../Interface/.idea/editor.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Interface/.idea/editor.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interface/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Interface/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interface/Core/Src/main.c" beforeDir="false" afterPath="$PROJECT_DIR$/../Interface/Core/Src/main.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Interface/Core/Src/propeller_efficiency.c" beforeDir="false" afterPath="$PROJECT_DIR$/../Interface/Core/Src/propeller_efficiency.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/editor.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/editor.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -79,8 +88,7 @@
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="mock:///dummy.cpp" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock:///home/senne/Documents/projects/Hi-horizon/repositories/Embedded/MTU_STM32/Middlewares/Third_Party/FatFs/src/diskio.c" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock:///home/senne/Documents/projects/Hi-horizon/repositories/Embedded/Commons/CANparser/CANparser.h" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="tRS7M3DM" />
@@ -97,6 +105,7 @@
   &quot;keyToString&quot;: {
     &quot;CMake Application.MTU_STM32.executor&quot;: &quot;Debug&quot;,
     &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,
+    &quot;CidrDebugProfileConversion262&quot;: &quot;true&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
@@ -109,9 +118,14 @@
     &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
     &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
     &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;dev&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;esp32__mqttPublisher&quot;,
     &quot;last_opened_file_path&quot;: &quot;/home/senne/Documents/projects/Hi-horizon/repositories/Embedded/MTU_STM32/MTU_STM32.ioc&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
     &quot;settings.editor.selected.configurable&quot;: &quot;cidr.DebugProfilesConfigurable&quot;
   }
 }</component>
@@ -163,18 +177,25 @@
       <item itemvalue="CMake Application.commons" />
     </list>
   </component>
-  <component name="SelectedDebugProfileService">{
-  &quot;profileIdByStamp&quot;: [
+  <component name="SelectedDebugProfileService"><![CDATA[{
+  "profileIdByStamp": [
     {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.MTU_STM32&quot;,
-        &quot;cmake&quot;: &quot;CMakeBuildProfile:Debug - Debug&quot;
+      "first": {
+        "##RUN_CONFIGURATION##": "CMake Application.MTU_STM32",
+        "cmake": null
       },
-      &quot;second&quot;: &quot;f2021c68-67be-49e5-bfbf-0bc82e62d488&quot;
+      "second": "f2021c68-67be-49e5-bfbf-0bc82e62d488"
+    },
+    {
+      "first": {
+        "##RUN_CONFIGURATION##": "CMake Application.MTU_STM32",
+        "cmake": "CMakeBuildProfile:Debug - Debug"
+      },
+      "second": "f2021c68-67be-49e5-bfbf-0bc82e62d488"
     }
   ],
-  &quot;modificationCount&quot;: 14
-}</component>
+  "modificationCount": 18
+}]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="058b4444-4f75-4b49-b8e5-d404601e9cf7" name="Changes" comment="" />
@@ -197,7 +218,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="MTU_STM32: add print_f_float build rule" />
     <MESSAGE value="MTU_STM32: SD mounting has now 3 retries before failing, added delays to increase chance of succesfull initialization" />
-    <option name="LAST_COMMIT_MESSAGE" value="MTU_STM32: SD mounting has now 3 retries before failing, added delays to increase chance of succesfull initialization" />
+    <MESSAGE value="Commons: remove esp_idf specific line in CMakeLists.txt, link buffer.h in CANparser.h correctly" />
+    <option name="LAST_COMMIT_MESSAGE" value="Commons: remove esp_idf specific line in CMakeLists.txt, link buffer.h in CANparser.h correctly" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

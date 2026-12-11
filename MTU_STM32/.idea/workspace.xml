@@ -89,6 +89,8 @@
 }</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="mock:///home/senne/Documents/projects/Hi-horizon/repositories/Embedded/Commons/CANparser/CANparser.h" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock:///dummy.cpp" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock:///home/senne/Documents/projects/Hi-horizon/repositories/Embedded/MTU_STM32/Middlewares/Third_Party/FatFs/src/diskio.c" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="tRS7M3DM" />

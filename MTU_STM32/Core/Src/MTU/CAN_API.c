@@ -53,6 +53,7 @@ void setCanTxHeaders() {
 	WiFiConfigModeControl.FDFormat		= FDCAN_CLASSIC_CAN;
 }
 
+// This works as the CANbus queue is 3 messages deep, otherwise we need to define a queue in the code
 void sendToCan(FDCAN_HandleTypeDef* hfdcan1, DataFrame* data) {
 	uint8_t TxData[8];
 	int32_t ind = 0;

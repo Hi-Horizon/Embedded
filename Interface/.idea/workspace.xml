@@ -39,6 +39,9 @@
       <change beforePath="$PROJECT_DIR$/Core/Src/main.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/main.c" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Core/Src/propeller_efficiency.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/propeller_efficiency.c" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../MTU_STM32/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../MTU_STM32/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Commons/CANparser/CANparser.h" beforeDir="false" afterPath="$PROJECT_DIR$/../Commons/CANparser/CANparser.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Commons/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../Commons/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,6 +69,7 @@
 }</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="mock:///dummy.cpp" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock:///home/senne/Documents/projects/Hi-horizon/repositories/Embedded/Interface/Core/Src/main.c" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="3RdfteEb" />
